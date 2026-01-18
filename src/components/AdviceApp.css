@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 425;
+  font-style: normal;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: #9E3B3B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div{
+    background-color: #FFEAD3;
+    text-align: center;
+    padding: 20px 30px;
+    border-radius: 20px;
+    
+}
+
+div button{
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #9E3B3B;
+    color: #fff;
+    cursor: pointer;
+}
+
+div button :hover
+{
+    background-color: #fff;
+    color: #9E3B3B;
+}
+
+div h3 {
+    font: 20px;
+    font-weight: 500;
+    color: #EA7B7B;
+}
+
+div p{
+    color: #EA7B7B;
+}
+b{
+    color: #9E3B3B;
+}
